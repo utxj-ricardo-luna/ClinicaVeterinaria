@@ -55,17 +55,17 @@ public class FrmMenu extends javax.swing.JFrame {
         );
         PanelMenuLayout.setVerticalGroup(
             PanelMenuLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 729, Short.MAX_VALUE)
+            .addGap(0, 722, Short.MAX_VALUE)
         );
 
         mnuBar.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
 
         mnuRegistrar.setBackground(new java.awt.Color(204, 204, 255));
-        mnuRegistrar.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\registrar.png")); // NOI18N
+        mnuRegistrar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/registrar.png"))); // NOI18N
         mnuRegistrar.setText("Registrar");
 
         mnuItemCliente.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        mnuItemCliente.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\clientes.png")); // NOI18N
+        mnuItemCliente.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/clientes.png"))); // NOI18N
         mnuItemCliente.setText("Clientes");
         mnuItemCliente.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -75,7 +75,7 @@ public class FrmMenu extends javax.swing.JFrame {
         mnuRegistrar.add(mnuItemCliente);
 
         mnuItemMascotas.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        mnuItemMascotas.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\mascotas.png")); // NOI18N
+        mnuItemMascotas.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/mascotas.png"))); // NOI18N
         mnuItemMascotas.setText("Mascotas");
         mnuItemMascotas.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -85,7 +85,7 @@ public class FrmMenu extends javax.swing.JFrame {
         mnuRegistrar.add(mnuItemMascotas);
 
         mnuPersonal.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        mnuPersonal.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\personal.png")); // NOI18N
+        mnuPersonal.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/personal.png"))); // NOI18N
         mnuPersonal.setText("Personal");
         mnuPersonal.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -96,7 +96,7 @@ public class FrmMenu extends javax.swing.JFrame {
 
         mnuBar.add(mnuRegistrar);
 
-        mnuDiagnosticos.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\diagnostico.png")); // NOI18N
+        mnuDiagnosticos.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/diagnostico.png"))); // NOI18N
         mnuDiagnosticos.setText("Diagnosticos");
 
         mnuItemDiagnostico.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
@@ -105,16 +105,21 @@ public class FrmMenu extends javax.swing.JFrame {
 
         mnuBar.add(mnuDiagnosticos);
 
-        mnuHistorial.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\historial.png")); // NOI18N
+        mnuHistorial.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/historial.png"))); // NOI18N
         mnuHistorial.setText("Historial");
 
         mnuItemHistorial.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
         mnuItemHistorial.setText("Reporte Historial");
+        mnuItemHistorial.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                mnuItemHistorialActionPerformed(evt);
+            }
+        });
         mnuHistorial.add(mnuItemHistorial);
 
         mnuBar.add(mnuHistorial);
 
-        mnuSalir.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\cancelar.png")); // NOI18N
+        mnuSalir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/salir.png"))); // NOI18N
         mnuSalir.setText("Salir");
         mnuSalir.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -178,6 +183,12 @@ public class FrmMenu extends javax.swing.JFrame {
         FrmPersonal personal = new FrmPersonal();
         personal.setVisible(true);
     }//GEN-LAST:event_mnuPersonalActionPerformed
+
+    private void mnuItemHistorialActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mnuItemHistorialActionPerformed
+        // TODO add your handling code here:
+        FrmHistorial historial = new FrmHistorial();
+        historial.setVisible(true);
+    }//GEN-LAST:event_mnuItemHistorialActionPerformed
 
     /**
      * @param args the command line arguments

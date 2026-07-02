@@ -58,42 +58,42 @@ public class FrmClientes extends javax.swing.JFrame {
 
         tbrMenu.setRollover(true);
 
-        btnNuevo.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\nuevo.png")); // NOI18N
+        btnNuevo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/clientes.png"))); // NOI18N
         btnNuevo.setText("Nuevo");
         btnNuevo.setFocusable(false);
         btnNuevo.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
         btnNuevo.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
         tbrMenu.add(btnNuevo);
 
-        btnGuardar.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\guardar.png")); // NOI18N
+        btnGuardar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/guardar.png"))); // NOI18N
         btnGuardar.setText("Guadar");
         btnGuardar.setFocusable(false);
         btnGuardar.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
         btnGuardar.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
         tbrMenu.add(btnGuardar);
 
-        btnBuscar.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\buscar.png")); // NOI18N
+        btnBuscar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/buscar.png"))); // NOI18N
         btnBuscar.setText("Buscar");
         btnBuscar.setFocusable(false);
         btnBuscar.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
         btnBuscar.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
         tbrMenu.add(btnBuscar);
 
-        btnEditar.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\editar.png")); // NOI18N
+        btnEditar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/editar.png"))); // NOI18N
         btnEditar.setText("Editar");
         btnEditar.setFocusable(false);
         btnEditar.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
         btnEditar.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
         tbrMenu.add(btnEditar);
 
-        btnEliminar.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\eliminar.png")); // NOI18N
+        btnEliminar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/eliminar.png"))); // NOI18N
         btnEliminar.setText("Eliminar");
         btnEliminar.setFocusable(false);
         btnEliminar.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
         btnEliminar.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
         tbrMenu.add(btnEliminar);
 
-        btnSalir.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\salir.png")); // NOI18N
+        btnSalir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/salir.png"))); // NOI18N
         btnSalir.setText("Salir");
         btnSalir.setFocusable(false);
         btnSalir.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
@@ -159,9 +159,8 @@ public class FrmClientes extends javax.swing.JFrame {
                         .addGap(39, 39, 39)
                         .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                             .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 0, Short.MAX_VALUE)
-                            .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                                .addComponent(txtNombre)
-                                .addComponent(txtApellidos, javax.swing.GroupLayout.DEFAULT_SIZE, 168, Short.MAX_VALUE))
+                            .addComponent(txtNombre)
+                            .addComponent(txtApellidos, javax.swing.GroupLayout.DEFAULT_SIZE, 228, Short.MAX_VALUE)
                             .addComponent(txtTelefono, javax.swing.GroupLayout.PREFERRED_SIZE, 168, javax.swing.GroupLayout.PREFERRED_SIZE)
                             .addComponent(txtCorreo, javax.swing.GroupLayout.DEFAULT_SIZE, 228, Short.MAX_VALUE)))
                     .addGroup(clientesPanelLayout.createSequentialGroup()

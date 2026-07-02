@@ -1,9 +1,11 @@
 com\mycompany\clinicaveterinaria\view\FrmLogin$2.class
+com\mycompany\clinicaveterinaria\view\FrmDiagnostico.class
 com\mycompany\clinicaveterinaria\view\FrmMenu$4.class
 com\mycompany\clinicaveterinaria\view\FrmMascotas$1.class
 com\mycompany\clinicaveterinaria\view\FrmClientes.class
 com\mycompany\clinicaveterinaria\view\FrmPersonal$1.class
 com\mycompany\clinicaveterinaria\view\FrmMenu$5.class
+com\mycompany\clinicaveterinaria\view\FrmMenu$7.class
 com\mycompany\clinicaveterinaria\view\FrmClientes$1.class
 com\mycompany\clinicaveterinaria\view\FrmMascotas.class
 com\mycompany\clinicaveterinaria\view\FrmMenu$2.class
@@ -13,7 +15,9 @@ com\mycompany\clinicaveterinaria\view\FrmMenu.class
 com\mycompany\clinicaveterinaria\view\FrmMenu$3.class
 com\mycompany\clinicaveterinaria\ClinicaVeterinaria.class
 com\mycompany\clinicaveterinaria\view\FrmMenu$1.class
+com\mycompany\clinicaveterinaria\view\FrmHistorial.class
 com\mycompany\clinicaveterinaria\view\FrmLogin.class
 com\mycompany\clinicaveterinaria\view\FrmMenu$6.class
+com\mycompany\clinicaveterinaria\view\FrmDiagnostico$1.class
 com\mycompany\clinicaveterinaria\view\FrmLogin$3.class
 com\mycompany\clinicaveterinaria\view\FrmPersonal.class

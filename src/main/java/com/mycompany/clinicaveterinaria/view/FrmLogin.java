@@ -40,9 +40,8 @@ public class FrmLogin extends javax.swing.JFrame {
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("Bienvenido a mi clinica veterinaria");
         setBackground(new java.awt.Color(0, 153, 255));
-        setPreferredSize(new java.awt.Dimension(600, 300));
 
-        PanelLogin.setBackground(new java.awt.Color(204, 255, 255));
+        PanelLogin.setBackground(new java.awt.Color(255, 255, 255));
 
         lblUsuario.setFont(new java.awt.Font("Yu Gothic UI Light", 1, 18)); // NOI18N
         lblUsuario.setText("Usuario:");
@@ -55,7 +54,7 @@ public class FrmLogin extends javax.swing.JFrame {
         jPasswordField1.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
 
         btnCancelar.setFont(new java.awt.Font("Yu Gothic UI", 1, 18)); // NOI18N
-        btnCancelar.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\cancelar.png")); // NOI18N
+        btnCancelar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/cancelar.png"))); // NOI18N
         btnCancelar.setText("Cancelar");
         btnCancelar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -64,7 +63,7 @@ public class FrmLogin extends javax.swing.JFrame {
         });
 
         btnEntrar.setFont(new java.awt.Font("Yu Gothic UI", 1, 18)); // NOI18N
-        btnEntrar.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\aceptar.png")); // NOI18N
+        btnEntrar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/aceptar.png"))); // NOI18N
         btnEntrar.setText("Entrar");
         btnEntrar.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
@@ -73,7 +72,7 @@ public class FrmLogin extends javax.swing.JFrame {
         });
 
         lblImagen.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
-        lblImagen.setIcon(new javax.swing.ImageIcon("C:\\Users\\DOCENTE-2\\Documents\\NetBeansProjects\\ClinicaVeterinaria\\src\\main\\resources\\images\\logo.png")); // NOI18N
+        lblImagen.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/logo.png"))); // NOI18N
 
         javax.swing.GroupLayout PanelLoginLayout = new javax.swing.GroupLayout(PanelLogin);
         PanelLogin.setLayout(PanelLoginLayout);
