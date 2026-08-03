@@ -101,6 +101,11 @@ public class FrmMenu extends javax.swing.JFrame {
 
         mnuItemDiagnostico.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
         mnuItemDiagnostico.setText("Diagnostico");
+        mnuItemDiagnostico.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                mnuItemDiagnosticoActionPerformed(evt);
+            }
+        });
         mnuDiagnosticos.add(mnuItemDiagnostico);
 
         mnuBar.add(mnuDiagnosticos);
@@ -189,6 +194,12 @@ public class FrmMenu extends javax.swing.JFrame {
         FrmHistorial historial = new FrmHistorial();
         historial.setVisible(true);
     }//GEN-LAST:event_mnuItemHistorialActionPerformed
+
+    private void mnuItemDiagnosticoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_mnuItemDiagnosticoActionPerformed
+        // TODO add your handling code here:
+        FrmDiagnostico diagnostico = new FrmDiagnostico();
+        diagnostico.setVisible(true);
+    }//GEN-LAST:event_mnuItemDiagnosticoActionPerformed
 
     /**
      * @param args the command line arguments

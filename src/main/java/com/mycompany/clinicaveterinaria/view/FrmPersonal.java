@@ -4,17 +4,30 @@
  */
 package com.mycompany.clinicaveterinaria.view;
 
+import com.mycompany.clinicaveterinaria.controller.ControllerPersonal;
+import com.mycompany.clinicaveterinaria.models.PersonalModel;
+import java.util.List;
+import javax.swing.JOptionPane;
+import javax.swing.JTable;
+import javax.swing.table.DefaultTableModel;
+
 /**
  *
  * @author DOCENTE-2
  */
 public class FrmPersonal extends javax.swing.JFrame {
-
+    private final DefaultTableModel modeloPersonal;
+    private int idPersonal = 0;
     /**
      * Creates new form FrmClientes
      */
     public FrmPersonal() {
+        modeloPersonal  = new DefaultTableModel(new Object[] {"Id","Tipo de Personal","Nombre", "Apellidos", ""
+                + "Dirección","Telefono", "Correo", "Usuario", "Contraseña"},0);
+        tblPersonal = new JTable(modeloPersonal);
+        listarPersonal();
         initComponents();
+        seleccionarPersonal();
     }
 
     /**
@@ -53,7 +66,7 @@ public class FrmPersonal extends javax.swing.JFrame {
         txtUsuario = new javax.swing.JTextField();
         txtContrasena = new javax.swing.JPasswordField();
         jLabel1 = new javax.swing.JLabel();
-        jComboBox1 = new javax.swing.JComboBox<>();
+        cboTipoPersonal = new javax.swing.JComboBox<>();
 
         setTitle("Operaciones del Personal");
 
@@ -69,6 +82,11 @@ public class FrmPersonal extends javax.swing.JFrame {
         btnNuevo.setFocusable(false);
         btnNuevo.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
         btnNuevo.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
+        btnNuevo.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnNuevoActionPerformed(evt);
+            }
+        });
         tbrMenu.add(btnNuevo);
 
         btnGuardar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/guardar.png"))); // NOI18N
@@ -76,6 +94,11 @@ public class FrmPersonal extends javax.swing.JFrame {
         btnGuardar.setFocusable(false);
         btnGuardar.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
         btnGuardar.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
+        btnGuardar.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnGuardarActionPerformed(evt);
+            }
+        });
         tbrMenu.add(btnGuardar);
 
         btnBuscar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/buscar.png"))); // NOI18N
@@ -90,6 +113,11 @@ public class FrmPersonal extends javax.swing.JFrame {
         btnEditar.setFocusable(false);
         btnEditar.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
         btnEditar.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
+        btnEditar.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnEditarActionPerformed(evt);
+            }
+        });
         tbrMenu.add(btnEditar);
 
         btnEliminar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/eliminar.png"))); // NOI18N
@@ -97,6 +125,11 @@ public class FrmPersonal extends javax.swing.JFrame {
         btnEliminar.setFocusable(false);
         btnEliminar.setHorizontalTextPosition(javax.swing.SwingConstants.CENTER);
         btnEliminar.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
+        btnEliminar.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                btnEliminarActionPerformed(evt);
+            }
+        });
         tbrMenu.add(btnEliminar);
 
         btnSalir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/images/salir.png"))); // NOI18N
@@ -134,17 +167,7 @@ public class FrmPersonal extends javax.swing.JFrame {
 
         txtCorreo.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
 
-        tblPersonal.setModel(new javax.swing.table.DefaultTableModel(
-            new Object [][] {
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null}
-            },
-            new String [] {
-                "Title 1", "Title 2", "Title 3", "Title 4"
-            }
-        ));
+        tblPersonal.setModel(modeloPersonal);
         jScrollPane2.setViewportView(tblPersonal);
 
         lblUsuario.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
@@ -160,8 +183,8 @@ public class FrmPersonal extends javax.swing.JFrame {
         jLabel1.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
         jLabel1.setText("Tipo de Personal:");
 
-        jComboBox1.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Auxiliar", "Veterinario" }));
+        cboTipoPersonal.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        cboTipoPersonal.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Auxiliar", "Veterinario" }));
 
         javax.swing.GroupLayout clientesPanelLayout = new javax.swing.GroupLayout(clientesPanel);
         clientesPanel.setLayout(clientesPanelLayout);
@@ -190,7 +213,7 @@ public class FrmPersonal extends javax.swing.JFrame {
                             .addComponent(txtCorreo)
                             .addComponent(txtUsuario)
                             .addComponent(txtContrasena)
-                            .addComponent(jComboBox1, 0, 228, Short.MAX_VALUE)))
+                            .addComponent(cboTipoPersonal, 0, 228, Short.MAX_VALUE)))
                     .addGroup(clientesPanelLayout.createSequentialGroup()
                         .addGap(23, 23, 23)
                         .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 572, javax.swing.GroupLayout.PREFERRED_SIZE))
@@ -241,7 +264,7 @@ public class FrmPersonal extends javax.swing.JFrame {
                             .addComponent(txtContrasena, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                         .addGap(37, 37, 37)
                         .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 263, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addComponent(jComboBox1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(cboTipoPersonal, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
@@ -262,6 +285,64 @@ public class FrmPersonal extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
+
+    private void btnGuardarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnGuardarActionPerformed
+        // TODO add your handling code here:
+        String tipo_personal =  cboTipoPersonal.getSelectedItem().toString().trim();
+        String nombre = txtNombre.getText().trim();
+        String apellidos = txtApellidos.getText().trim();
+        String direccion = txtDireccion.getText().trim();
+        String telefono = txtTelefono.getText().trim();
+        String correo = txtCorreo.getText().trim();
+        String usuario = txtUsuario.getText().trim();
+        String contrasena = new String(txtContrasena.getPassword());   
+        
+        if(!tipo_personal.isEmpty() || !nombre.isEmpty() || !apellidos.isEmpty() || !direccion.isEmpty() || 
+                !telefono.isEmpty() || !correo.isEmpty() || !usuario.isEmpty() || !contrasena.isEmpty()){
+            
+            ControllerPersonal.insertarPersonal(new PersonalModel(tipo_personal, nombre, apellidos, direccion, telefono, correo, usuario, contrasena));
+            listarPersonal();
+            limpiarCampos();
+        }
+                
+    }//GEN-LAST:event_btnGuardarActionPerformed
+
+    private void btnNuevoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnNuevoActionPerformed
+        // TODO add your handling code here:
+        limpiarCampos();
+    }//GEN-LAST:event_btnNuevoActionPerformed
+
+    private void btnEliminarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnEliminarActionPerformed
+        // TODO add your handling code here:
+        if(idPersonal==0){
+            JOptionPane.showMessageDialog(this, "Selecciona un registro en la tabla");
+        }else{
+            ControllerPersonal.eliminarPersonal(idPersonal);
+            JOptionPane.showMessageDialog(this, "Datos eliminados");
+            listarPersonal();
+        }
+    }//GEN-LAST:event_btnEliminarActionPerformed
+
+    private void btnEditarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnEditarActionPerformed
+        // TODO add your handling code here:
+        String tipo_personal =  cboTipoPersonal.getSelectedItem().toString().trim();
+        String nombre = txtNombre.getText().trim();
+        String apellidos = txtApellidos.getText().trim();
+        String direccion = txtDireccion.getText().trim();
+        String telefono = txtTelefono.getText().trim();
+        String correo = txtCorreo.getText().trim();
+        String usuario = txtUsuario.getText().trim();
+        String contrasena = new String(txtContrasena.getPassword()); 
+        
+        if(idPersonal==0){
+            JOptionPane.showMessageDialog(this, "Selecciona un registro en la tabla");
+        }else{
+            ControllerPersonal.actuaizarPersonal(new PersonalModel(tipo_personal, nombre, apellidos, direccion, telefono, correo, usuario, contrasena));
+            JOptionPane.showMessageDialog(this, "Datos actuaizados");
+            listarPersonal();
+            limpiarCampos();
+        }
+    }//GEN-LAST:event_btnEditarActionPerformed
 
     /**
      * @param args the command line arguments
@@ -306,8 +387,8 @@ public class FrmPersonal extends javax.swing.JFrame {
     private javax.swing.JButton btnGuardar;
     private javax.swing.JButton btnNuevo;
     private javax.swing.JButton btnSalir;
+    private javax.swing.JComboBox<String> cboTipoPersonal;
     private javax.swing.JPanel clientesPanel;
-    private javax.swing.JComboBox<String> jComboBox1;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
@@ -329,4 +410,42 @@ public class FrmPersonal extends javax.swing.JFrame {
     private javax.swing.JTextField txtTelefono;
     private javax.swing.JTextField txtUsuario;
     // End of variables declaration//GEN-END:variables
+
+    private void listarPersonal() {
+        modeloPersonal.setRowCount(0);
+        List<PersonalModel> personal = ControllerPersonal.obtenerPersonal();
+        for(PersonalModel r : personal){
+            modeloPersonal.addRow(new Object[]{r.getIdtbl_personal(),r.getTipo_personal(),r.getNombre(),r.getApellidos(),r.getDireccion(), r.getTelefono(), r.getCorreo(),r.getUsuario(), r.getContrasena()});
+        }
+    }
+    private void limpiarCampos(){
+        txtNombre.setText("");
+        txtApellidos.setText("");
+        txtDireccion.setText("");
+        txtTelefono.setText("");
+        txtCorreo.setText("");
+        txtUsuario.setText("");
+        txtContrasena.setText("");
+        
+    }
+
+    private void seleccionarPersonal() {
+        tblPersonal.getSelectionModel().addListSelectionListener(e -> {
+            if(!e.getValueIsAdjusting()){
+                int fila = tblPersonal.getSelectedRow();
+                if(fila!= -1){
+                    idPersonal = Integer.parseInt(tblPersonal.getValueAt(fila, 0).toString());
+                    //cboTipoPersonal.setSelectedItem();
+                    txtNombre.setText(tblPersonal.getValueAt(fila, 2).toString());
+                    txtApellidos.setText(tblPersonal.getValueAt(fila, 3).toString());
+                    txtDireccion.setText(tblPersonal.getValueAt(fila, 4).toString());
+                    txtTelefono.setText(tblPersonal.getValueAt(fila, 5).toString());
+                    txtCorreo.setText(tblPersonal.getValueAt(fila, 6).toString());
+                    txtUsuario.setText(tblPersonal.getValueAt(fila, 7).toString());
+                    txtContrasena.setText(tblPersonal.getValueAt(fila, 8).toString());
+                    
+                }
+            }
+        });
+    }
 }

@@ -35,46 +35,46 @@ public class FrmDiagnostico extends javax.swing.JFrame {
         btnEditar = new javax.swing.JButton();
         btnEliminar = new javax.swing.JButton();
         btnSalir = new javax.swing.JButton();
-        lblNombre = new javax.swing.JLabel();
-        lblDireccion = new javax.swing.JLabel();
-        lblTelefono = new javax.swing.JLabel();
-        lblCorreo = new javax.swing.JLabel();
-        lblApellidos = new javax.swing.JLabel();
-        txtNombre = new javax.swing.JTextField();
-        txtTelefono = new javax.swing.JTextField();
+        lblMascota = new javax.swing.JLabel();
+        lblTipoDiagnostico = new javax.swing.JLabel();
+        lblSintoma = new javax.swing.JLabel();
+        lblDiagnostico = new javax.swing.JLabel();
+        lblPersonal = new javax.swing.JLabel();
+        txtDiagnostico = new javax.swing.JTextField();
+        txtMes = new javax.swing.JTextField();
         jScrollPane1 = new javax.swing.JScrollPane();
-        txtDireccion = new javax.swing.JTextArea();
-        txtCorreo = new javax.swing.JTextField();
+        txtSintomas = new javax.swing.JTextArea();
         jScrollPane2 = new javax.swing.JScrollPane();
-        tblCliente = new javax.swing.JTable();
-        jComboBox1 = new javax.swing.JComboBox<>();
-        jComboBox2 = new javax.swing.JComboBox<>();
-        jComboBox3 = new javax.swing.JComboBox<>();
-        lblCorreo1 = new javax.swing.JLabel();
-        jComboBox4 = new javax.swing.JComboBox<>();
-        lblCorreo2 = new javax.swing.JLabel();
-        lblCorreo3 = new javax.swing.JLabel();
-        lblCorreo4 = new javax.swing.JLabel();
-        jComboBox5 = new javax.swing.JComboBox<>();
-        lblCorreo5 = new javax.swing.JLabel();
-        txtCorreo1 = new javax.swing.JTextField();
-        txtCorreo2 = new javax.swing.JTextField();
-        lblCorreo6 = new javax.swing.JLabel();
-        txtTelefono1 = new javax.swing.JTextField();
-        txtTelefono2 = new javax.swing.JTextField();
+        tblDiagnostico = new javax.swing.JTable();
+        cboMascota = new javax.swing.JComboBox<>();
+        cboPersonal = new javax.swing.JComboBox<>();
+        txtTipoDiagnostico = new javax.swing.JComboBox<>();
+        lblGravedad = new javax.swing.JLabel();
+        cboGravedad = new javax.swing.JComboBox<>();
+        lblFecha = new javax.swing.JLabel();
+        lblHora = new javax.swing.JLabel();
+        lblCEstadoTratamiento = new javax.swing.JLabel();
+        cboEstadoTratamiento = new javax.swing.JComboBox<>();
+        lblTemperatura = new javax.swing.JLabel();
+        txtTemperatura = new javax.swing.JTextField();
+        txtPeso = new javax.swing.JTextField();
+        lblPeso = new javax.swing.JLabel();
+        txtAnio = new javax.swing.JTextField();
+        txtDia = new javax.swing.JTextField();
         lblCorreo7 = new javax.swing.JLabel();
         lblCorreo8 = new javax.swing.JLabel();
         lblCorreo9 = new javax.swing.JLabel();
         lblCorreo10 = new javax.swing.JLabel();
         lblCorreo11 = new javax.swing.JLabel();
-        txtCorreo3 = new javax.swing.JTextField();
+        spHora = new javax.swing.JSpinner();
+        spMinuto = new javax.swing.JSpinner();
 
         setTitle("Realizar Diagnostios");
 
         clientesPanel.setBackground(new java.awt.Color(255, 255, 255));
 
         lblTitulo.setFont(new java.awt.Font("Yu Gothic UI", 1, 24)); // NOI18N
-        lblTitulo.setText("Diagnostico");
+        lblTitulo.setText("Diagnostico Médico");
 
         tbrMenu.setRollover(true);
 
@@ -120,86 +120,85 @@ public class FrmDiagnostico extends javax.swing.JFrame {
         btnSalir.setVerticalTextPosition(javax.swing.SwingConstants.BOTTOM);
         tbrMenu.add(btnSalir);
 
-        lblNombre.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblNombre.setText("Mascota:");
+        lblMascota.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblMascota.setText("Mascota:");
 
-        lblDireccion.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblDireccion.setText("Tipo de Diagnostico:");
+        lblTipoDiagnostico.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblTipoDiagnostico.setText("Tipo de Diagnostico:");
 
-        lblTelefono.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblTelefono.setText("Sintomas:");
+        lblSintoma.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblSintoma.setText("Sintomas:");
 
-        lblCorreo.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblCorreo.setText("Diagnostico Médico:");
+        lblDiagnostico.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblDiagnostico.setText("Diagnostico Médico:");
 
-        lblApellidos.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblApellidos.setText("Personal:");
+        lblPersonal.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblPersonal.setText("Personal:");
 
-        txtNombre.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        txtDiagnostico.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
 
-        txtTelefono.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        txtTelefono.setToolTipText("");
+        txtMes.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        txtMes.setToolTipText("");
 
-        txtDireccion.setColumns(20);
-        txtDireccion.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        txtDireccion.setRows(5);
-        jScrollPane1.setViewportView(txtDireccion);
+        txtSintomas.setColumns(20);
+        txtSintomas.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        txtSintomas.setRows(5);
+        jScrollPane1.setViewportView(txtSintomas);
 
-        txtCorreo.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-
-        tblCliente.setModel(new javax.swing.table.DefaultTableModel(
+        tblDiagnostico.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null},
-                {null, null, null, null}
+                {null, null, null, null, null},
+                {null, null, null, null, null},
+                {null, null, null, null, null},
+                {null, null, null, null, null},
+                {null, null, null, null, null}
             },
             new String [] {
-                "Title 1", "Title 2", "Title 3", "Title 4"
+                "Title 1", "Title 2", "Title 3", "Title 4", "Title 5"
             }
         ));
-        jScrollPane2.setViewportView(tblCliente);
+        jScrollPane2.setViewportView(tblDiagnostico);
 
-        jComboBox1.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        jComboBox1.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Selecciona Mascota" }));
+        cboMascota.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        cboMascota.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Selecciona Mascota" }));
 
-        jComboBox2.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        jComboBox2.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Selecciona Personal" }));
+        cboPersonal.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        cboPersonal.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Selecciona Personal" }));
 
-        jComboBox3.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        jComboBox3.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Presuntivo", "Diferencial", "Definitivo" }));
+        txtTipoDiagnostico.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        txtTipoDiagnostico.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Presuntivo", "Diferencial", "Definitivo" }));
 
-        lblCorreo1.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblCorreo1.setText("Gravedad:");
+        lblGravedad.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblGravedad.setText("Gravedad:");
 
-        jComboBox4.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        jComboBox4.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Leve", "Moderado", "Grave", "Critico" }));
+        cboGravedad.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        cboGravedad.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Leve", "Moderado", "Grave", "Critico" }));
 
-        lblCorreo2.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblCorreo2.setText("Fecha:");
+        lblFecha.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblFecha.setText("Fecha:");
 
-        lblCorreo3.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblCorreo3.setText("Hora:");
+        lblHora.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblHora.setText("Hora:");
 
-        lblCorreo4.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblCorreo4.setText("Estado del Tratamiento:");
+        lblCEstadoTratamiento.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblCEstadoTratamiento.setText("Estado del Tratamiento:");
 
-        jComboBox5.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        jComboBox5.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Activo", "En Tratamiento", "Resuelto", "Descartado" }));
+        cboEstadoTratamiento.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        cboEstadoTratamiento.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "Activo", "En Tratamiento", "Resuelto", "Descartado" }));
 
-        lblCorreo5.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblCorreo5.setText("Temperatura:");
+        lblTemperatura.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblTemperatura.setText("Temperatura:");
 
-        txtCorreo1.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        txtTemperatura.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
 
-        txtCorreo2.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        txtPeso.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
 
-        lblCorreo6.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
-        lblCorreo6.setText("Peso:");
+        lblPeso.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        lblPeso.setText("Peso:");
 
-        txtTelefono1.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        txtAnio.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
 
-        txtTelefono2.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        txtDia.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
 
         lblCorreo7.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
         lblCorreo7.setText("Dia");
@@ -216,7 +215,9 @@ public class FrmDiagnostico extends javax.swing.JFrame {
         lblCorreo11.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
         lblCorreo11.setText("Minuto");
 
-        txtCorreo3.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+        spHora.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
+
+        spMinuto.setFont(new java.awt.Font("Yu Gothic UI", 0, 18)); // NOI18N
 
         javax.swing.GroupLayout clientesPanelLayout = new javax.swing.GroupLayout(clientesPanel);
         clientesPanel.setLayout(clientesPanelLayout);
@@ -232,21 +233,21 @@ public class FrmDiagnostico extends javax.swing.JFrame {
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, clientesPanelLayout.createSequentialGroup()
                         .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                             .addGroup(clientesPanelLayout.createSequentialGroup()
-                                .addComponent(lblNombre)
+                                .addComponent(lblMascota)
                                 .addGap(18, 18, 18)
-                                .addComponent(jComboBox1, javax.swing.GroupLayout.PREFERRED_SIZE, 311, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(cboMascota, javax.swing.GroupLayout.PREFERRED_SIZE, 311, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(45, 45, 45)
                                 .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(lblCorreo)
-                                    .addComponent(lblCorreo1))
+                                    .addComponent(lblDiagnostico)
+                                    .addComponent(lblGravedad))
                                 .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addGroup(clientesPanelLayout.createSequentialGroup()
                                         .addGap(18, 18, 18)
-                                        .addComponent(txtNombre))
+                                        .addComponent(txtDiagnostico))
                                     .addGroup(clientesPanelLayout.createSequentialGroup()
                                         .addGap(18, 18, 18)
                                         .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                            .addComponent(jComboBox4, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                                            .addComponent(cboGravedad, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                                             .addGroup(clientesPanelLayout.createSequentialGroup()
                                                 .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                                     .addGroup(clientesPanelLayout.createSequentialGroup()
@@ -256,61 +257,57 @@ public class FrmDiagnostico extends javax.swing.JFrame {
                                                         .addGap(33, 33, 33)
                                                         .addComponent(lblCorreo9))
                                                     .addGroup(clientesPanelLayout.createSequentialGroup()
-                                                        .addComponent(txtTelefono2, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                                        .addComponent(txtDia, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE)
                                                         .addGap(18, 18, 18)
-                                                        .addComponent(txtTelefono, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                                        .addComponent(txtMes, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE)
                                                         .addGap(18, 18, 18)
-                                                        .addComponent(txtTelefono1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                                        .addComponent(txtAnio, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                                    .addGroup(clientesPanelLayout.createSequentialGroup()
+                                                        .addGap(6, 6, 6)
+                                                        .addComponent(lblCorreo10)))
                                                 .addGap(0, 0, Short.MAX_VALUE))))))
                             .addComponent(jScrollPane2)
                             .addGroup(clientesPanelLayout.createSequentialGroup()
                                 .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
                                         .addGroup(javax.swing.GroupLayout.Alignment.LEADING, clientesPanelLayout.createSequentialGroup()
-                                            .addComponent(lblApellidos)
+                                            .addComponent(lblPersonal)
                                             .addGap(18, 18, 18)
-                                            .addComponent(jComboBox2, javax.swing.GroupLayout.PREFERRED_SIZE, 311, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                            .addComponent(cboPersonal, javax.swing.GroupLayout.PREFERRED_SIZE, 311, javax.swing.GroupLayout.PREFERRED_SIZE))
                                         .addGroup(clientesPanelLayout.createSequentialGroup()
-                                            .addComponent(lblDireccion)
+                                            .addComponent(lblTipoDiagnostico)
                                             .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                            .addComponent(jComboBox3, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                                            .addComponent(txtTipoDiagnostico, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
                                         .addGroup(javax.swing.GroupLayout.Alignment.LEADING, clientesPanelLayout.createSequentialGroup()
-                                            .addComponent(lblTelefono)
+                                            .addComponent(lblSintoma)
                                             .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                                             .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 308, javax.swing.GroupLayout.PREFERRED_SIZE)))
                                     .addGroup(clientesPanelLayout.createSequentialGroup()
-                                        .addComponent(lblCorreo5)
+                                        .addComponent(lblTemperatura)
                                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                        .addComponent(txtCorreo1, javax.swing.GroupLayout.PREFERRED_SIZE, 83, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                        .addComponent(txtTemperatura, javax.swing.GroupLayout.PREFERRED_SIZE, 83, javax.swing.GroupLayout.PREFERRED_SIZE)
                                         .addGap(18, 18, 18)
-                                        .addComponent(lblCorreo6)
+                                        .addComponent(lblPeso)
                                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                        .addComponent(txtCorreo2, javax.swing.GroupLayout.PREFERRED_SIZE, 83, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                                        .addComponent(txtPeso, javax.swing.GroupLayout.PREFERRED_SIZE, 83, javax.swing.GroupLayout.PREFERRED_SIZE)))
                                 .addGap(45, 45, 45)
                                 .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addGroup(clientesPanelLayout.createSequentialGroup()
-                                        .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                            .addComponent(lblCorreo2)
-                                            .addGroup(clientesPanelLayout.createSequentialGroup()
-                                                .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING, false)
-                                                    .addGroup(javax.swing.GroupLayout.Alignment.LEADING, clientesPanelLayout.createSequentialGroup()
-                                                        .addComponent(lblCorreo3)
-                                                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                                                        .addComponent(txtCorreo3, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                                    .addGroup(javax.swing.GroupLayout.Alignment.LEADING, clientesPanelLayout.createSequentialGroup()
-                                                        .addGap(181, 181, 181)
-                                                        .addComponent(lblCorreo10)))
-                                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                                                .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                                    .addGroup(clientesPanelLayout.createSequentialGroup()
-                                                        .addGap(6, 6, 6)
-                                                        .addComponent(txtCorreo, javax.swing.GroupLayout.PREFERRED_SIZE, 45, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                                    .addComponent(lblCorreo11))))
-                                        .addGap(0, 0, Short.MAX_VALUE))
-                                    .addGroup(clientesPanelLayout.createSequentialGroup()
-                                        .addComponent(lblCorreo4)
+                                        .addComponent(lblCEstadoTratamiento)
                                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                        .addComponent(jComboBox5, 0, 238, Short.MAX_VALUE)))))
+                                        .addComponent(cboEstadoTratamiento, 0, 238, Short.MAX_VALUE))
+                                    .addComponent(lblFecha)
+                                    .addGroup(clientesPanelLayout.createSequentialGroup()
+                                        .addComponent(lblHora)
+                                        .addGap(138, 138, 138)
+                                        .addComponent(spHora, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                        .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                                            .addGroup(clientesPanelLayout.createSequentialGroup()
+                                                .addGap(29, 29, 29)
+                                                .addComponent(lblCorreo11))
+                                            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, clientesPanelLayout.createSequentialGroup()
+                                                .addGap(22, 22, 22)
+                                                .addComponent(spMinuto, javax.swing.GroupLayout.PREFERRED_SIZE, 64, javax.swing.GroupLayout.PREFERRED_SIZE)))))))
                         .addGap(48, 48, 48))))
         );
         clientesPanelLayout.setVerticalGroup(
@@ -321,16 +318,16 @@ public class FrmDiagnostico extends javax.swing.JFrame {
                 .addComponent(lblTitulo)
                 .addGap(34, 34, 34)
                 .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lblNombre)
-                    .addComponent(jComboBox1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(lblCorreo)
-                    .addComponent(txtNombre, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(lblMascota)
+                    .addComponent(cboMascota, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lblDiagnostico)
+                    .addComponent(txtDiagnostico, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(18, 18, 18)
                 .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lblApellidos)
-                    .addComponent(jComboBox2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(lblCorreo1)
-                    .addComponent(jComboBox4, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(lblPersonal)
+                    .addComponent(cboPersonal, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lblGravedad)
+                    .addComponent(cboGravedad, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(0, 15, Short.MAX_VALUE)
                 .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                     .addGroup(clientesPanelLayout.createSequentialGroup()
@@ -338,36 +335,36 @@ public class FrmDiagnostico extends javax.swing.JFrame {
                             .addComponent(lblCorreo7)
                             .addComponent(lblCorreo8)
                             .addComponent(lblCorreo9)
-                            .addComponent(lblDireccion))
+                            .addComponent(lblTipoDiagnostico))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(txtTelefono2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(txtTelefono, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(txtTelefono1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(lblCorreo2))
+                            .addComponent(txtDia, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtMes, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(txtAnio, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(lblFecha))
                         .addGap(12, 12, 12)
                         .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
                             .addComponent(lblCorreo10)
                             .addComponent(lblCorreo11))
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                         .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                            .addComponent(lblCorreo3)
-                            .addComponent(txtCorreo, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                            .addComponent(txtCorreo3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                            .addComponent(lblHora)
+                            .addComponent(spHora, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(spMinuto, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)))
                     .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, clientesPanelLayout.createSequentialGroup()
-                        .addComponent(jComboBox3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addComponent(txtTipoDiagnostico, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                         .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(lblTelefono)
+                            .addComponent(lblSintoma)
                             .addComponent(jScrollPane1, javax.swing.GroupLayout.PREFERRED_SIZE, 92, javax.swing.GroupLayout.PREFERRED_SIZE))))
                 .addGap(18, 18, 18)
                 .addGroup(clientesPanelLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(lblCorreo4)
-                    .addComponent(jComboBox5, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(lblCorreo5)
-                    .addComponent(txtCorreo1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(lblCorreo6)
-                    .addComponent(txtCorreo2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(lblCEstadoTratamiento)
+                    .addComponent(cboEstadoTratamiento, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lblTemperatura)
+                    .addComponent(txtTemperatura, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(lblPeso)
+                    .addComponent(txtPeso, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(68, 68, 68)
                 .addComponent(jScrollPane2, javax.swing.GroupLayout.PREFERRED_SIZE, 363, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(82, 82, 82))
@@ -430,41 +427,41 @@ public class FrmDiagnostico extends javax.swing.JFrame {
     private javax.swing.JButton btnGuardar;
     private javax.swing.JButton btnNuevo;
     private javax.swing.JButton btnSalir;
+    private javax.swing.JComboBox<String> cboEstadoTratamiento;
+    private javax.swing.JComboBox<String> cboGravedad;
+    private javax.swing.JComboBox<String> cboMascota;
+    private javax.swing.JComboBox<String> cboPersonal;
     private javax.swing.JPanel clientesPanel;
-    private javax.swing.JComboBox<String> jComboBox1;
-    private javax.swing.JComboBox<String> jComboBox2;
-    private javax.swing.JComboBox<String> jComboBox3;
-    private javax.swing.JComboBox<String> jComboBox4;
-    private javax.swing.JComboBox<String> jComboBox5;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JScrollPane jScrollPane2;
-    private javax.swing.JLabel lblApellidos;
-    private javax.swing.JLabel lblCorreo;
-    private javax.swing.JLabel lblCorreo1;
+    private javax.swing.JLabel lblCEstadoTratamiento;
     private javax.swing.JLabel lblCorreo10;
     private javax.swing.JLabel lblCorreo11;
-    private javax.swing.JLabel lblCorreo2;
-    private javax.swing.JLabel lblCorreo3;
-    private javax.swing.JLabel lblCorreo4;
-    private javax.swing.JLabel lblCorreo5;
-    private javax.swing.JLabel lblCorreo6;
     private javax.swing.JLabel lblCorreo7;
     private javax.swing.JLabel lblCorreo8;
     private javax.swing.JLabel lblCorreo9;
-    private javax.swing.JLabel lblDireccion;
-    private javax.swing.JLabel lblNombre;
-    private javax.swing.JLabel lblTelefono;
+    private javax.swing.JLabel lblDiagnostico;
+    private javax.swing.JLabel lblFecha;
+    private javax.swing.JLabel lblGravedad;
+    private javax.swing.JLabel lblHora;
+    private javax.swing.JLabel lblMascota;
+    private javax.swing.JLabel lblPersonal;
+    private javax.swing.JLabel lblPeso;
+    private javax.swing.JLabel lblSintoma;
+    private javax.swing.JLabel lblTemperatura;
+    private javax.swing.JLabel lblTipoDiagnostico;
     private javax.swing.JLabel lblTitulo;
-    private javax.swing.JTable tblCliente;
+    private javax.swing.JSpinner spHora;
+    private javax.swing.JSpinner spMinuto;
+    private javax.swing.JTable tblDiagnostico;
     private javax.swing.JToolBar tbrMenu;
-    private javax.swing.JTextField txtCorreo;
-    private javax.swing.JTextField txtCorreo1;
-    private javax.swing.JTextField txtCorreo2;
-    private javax.swing.JTextField txtCorreo3;
-    private javax.swing.JTextArea txtDireccion;
-    private javax.swing.JTextField txtNombre;
-    private javax.swing.JTextField txtTelefono;
-    private javax.swing.JTextField txtTelefono1;
-    private javax.swing.JTextField txtTelefono2;
+    private javax.swing.JTextField txtAnio;
+    private javax.swing.JTextField txtDia;
+    private javax.swing.JTextField txtDiagnostico;
+    private javax.swing.JTextField txtMes;
+    private javax.swing.JTextField txtPeso;
+    private javax.swing.JTextArea txtSintomas;
+    private javax.swing.JTextField txtTemperatura;
+    private javax.swing.JComboBox<String> txtTipoDiagnostico;
     // End of variables declaration//GEN-END:variables
 }
